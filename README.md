@@ -1,12 +1,13 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,45:00B4D8,100:00E5FF&height=240&section=header&text=Sri%20Khyathi%20Ambadipudi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Full%20Stack%20%7C%20IoT&descAlignY=60&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,45:00B4D8,100:00E5FF&height=240&section=header&text=SRI%20KHYATHI&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Full%20Stack%20%7C%20IoT&descAlignY=60&descSize=18" alt="Sri Khyathi Header" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=700&color=00D9FF&center=true&vCenter=true&width=850&lines=Hello%2C+I'm+Sri+Khyathi+Ambadipudi+%F0%9F%91%8B;Electronics+%26+Communication+Engineering+Graduate+%F0%9F%8E%93;Software+%7C+AI%2FML+%7C+Full+Stack+Developer+%F0%9F%92%BB;Building+Real-World+Technology+Solutions+%F0%9F%9A%80;Learn+%E2%86%92+Build+%E2%86%92+Deploy+%E2%86%92+Improve+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&duration=2600&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&height=60&lines=HELLO%2C%20I%27M%20SRI%20KHYATHI%20%F0%9F%91%8B%3BSoftware%20Developer%20%7C%20AI%2FML%20%7C%20Full%20Stack%20Developer%20%F0%9F%92%BB%3BBuilding%20Real-World%20Technology%20Solutions%20%F0%9F%9A%80%3BLearn%20%7C%20Build%20%7C%20Deploy%20%7C%20Improve" alt="Sri Khyathi Typing Animation" />
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Software%20Development-6C63FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7C3AED?style=for-the-badge"/>
@@ -15,7 +16,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=srikhyathi&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://profile-counter.glitch.me/srikhyathi/count.svg" alt="GitHub Profile Views" />
 
 </div>
 
@@ -23,7 +24,7 @@
 
 # 👋 About Me
 
-Hi! I'm **Sri Khyathi Ambadipudi**, an **Electronics & Communication Engineering graduate** with a strong interest in software development, artificial intelligence, full-stack development, databases, IoT and cloud technologies.
+Hi! I'm **Sri Khyathi**, with a strong interest in software development, artificial intelligence, full-stack development, databases, IoT, and cloud technologies.
 
 I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects.
 
@@ -46,17 +47,17 @@ I enjoy transforming ideas into practical applications and continuously improvin
 
 ### 💻 Software & Full Stack
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,html,css,react,spring,django,flask,mysql,oracle,git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,html,css,react,spring,django,flask,mysql,oracle,git,github,vscode,linux" alt="Software and Full Stack Technologies" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2200&pause=600&center=true&vCenter=true&width=700&lines=Python+%7C+Java+%7C+C+%7C+C%2B%2B;React+%7C+Spring+Boot+%7C+Django+%7C+Flask;SQL+%7C+PL%2FSQL+%7C+Oracle+%7C+MySQL;YOLO+%7C+TensorFlow+%7C+OpenCV;REST+APIs+%7C+Git+%7C+Linux+%7C+IoT" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=2200&pause=800&color=00D9FF&center=true&vCenter=true&width=850&height=55&lines=Python%20%7C%20Java%20%7C%20C%20%7C%20C%2B%2B%3BReact%20%7C%20Spring%20Boot%20%7C%20Django%20%7C%20Flask%3BSQL%20%7C%20PL%2FSQL%20%7C%20Oracle%20%7C%20MySQL%3BYOLO%20%7C%20TensorFlow%20%7C%20OpenCV%3BREST%20APIs%20%7C%20Git%20%7C%20Linux%20%7C%20IoT" alt="Technology Stack Animation" />
 
 <br/><br/>
 
 ### ☁️ Cloud & DevOps
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform" alt="Cloud and DevOps Technologies" />
 
 <br/><br/>
 
@@ -69,11 +70,11 @@ I enjoy transforming ideas into practical applications and continuously improvin
 
 ---
 
-# 🚀 Featured Projects
+# 🚀 Projects
 
 <div align="center">
 
-### Building technology that solves real-world problems.
+### Building resilient, production-grade technology that solves real-world challenges.
 
 </div>
 
@@ -84,114 +85,73 @@ I enjoy transforming ideas into practical applications and continuously improvin
 
 <td width="50%" valign="top">
 
-# 🤖 AI Career Intelligence Platform
+## ☁️ [Automated Multi-Region CI/CD & Infrastructure](https://github.com/srikhyathi/Automated-Multi-Region-CI-CD-Infrastructure)
 
-### `AI × NLP × Full Stack × Cloud`
+### `AWS (EKS, VPC) × Terraform IaC × Docker × GitHub Actions`
 
-An intelligent career platform concept focused on helping users understand their career fit by analysing resumes, job descriptions and technical skills.
+Production-grade Infrastructure as Code (Terraform) and CI/CD deployment pipeline provisioning resilient AWS VPCs and EKS clusters across primary (`us-east-1`) and secondary (`eu-central-1`) regions with zero-downtime rolling updates (`maxSurge: 1, maxUnavailable: 0`) and Prometheus health metrics.
 
-### ✨ Planned Capabilities
+<br/>
 
-- 📄 Resume analysis
-- 🧠 AI-powered skill extraction
-- 🔍 Job description analysis
-- 📊 Resume-to-job matching
-- 🎯 Skill-gap identification
-- 💼 Job recommendations
-- 📚 Personalized learning recommendations
-- 📈 Career analytics
-- 🔐 Authentication
-- 🌐 REST APIs
-- ☁️ Cloud deployment
+### 🛠️ Technology Stack
 
-### 🛠️ Technology Direction
-
-`Python` `FastAPI` `React` `SQL` `NLP` `Machine Learning` `Docker` `AWS` `Azure` `GCP` `Terraform`
-
-**🚧 Building / Planned Project**
+`AWS (EKS, VPC, ECR)` `Terraform` `Docker` `Kubernetes` `GitHub Actions` `Python` `FastAPI`
 
 </td>
 
 <td width="50%" valign="top">
 
-# 🚗 AI Pothole Recognition & Alert System
+## 🔮 [OmniSight — Autonomous Multimodal UI Self-Healing](https://github.com/srikhyathi/OmniSight-Multimodal-UI-Self-Healing)
 
-### `AI × Computer Vision × IoT`
+### `Python × FastAPI × Playwright × Visual QA × Automation`
 
-An AI-driven road-safety system designed to recognize potholes and provide location-based alerts using computer vision, camera streaming and GPS.
+Enterprise-scale backend microservices for autonomous multimodal UI visual layout anomaly checking and dynamic self-healing, developed during internship at Infotact Solutions with automated branch workflows and pull request lifecycle integration.
 
-### ✨ Key Features
+<br/>
 
-- 🎯 Pothole detection
-- 📷 Camera-based monitoring
-- 🤖 YOLO-based computer vision
-- 🧠 OpenCV image processing
-- 📍 GPS location identification
-- 📡 ESP32 integration
-- ☁️ Cloud-based alert mechanism
-- 🚘 Autonomous vehicle alert concept
+### 🛠️ Technology Stack
 
-### 🛠️ Technologies
+`Python` `FastAPI` `Playwright` `PostgreSQL` `Docker` `Git & PR Automation` `REST APIs`
 
-`YOLO` `Python` `OpenCV` `TensorFlow` `ESP32` `GPS` `IoT`
+</td>
 
-### 🏆 Publication
+</tr>
+<tr>
 
-**IEEE Published · ICOSEC 2024**
+<td width="50%" valign="top">
+
+## 🚗 [AI-Driven Pothole Recognition & Alert System](https://github.com/srikhyathi/AI-Pothole-Recognition)
+
+### `Computer Vision × YOLOv8 × IEEE Published × ICOSEC 2024 (5th Place)`
+
+Edge-native computer vision platform detecting road hazards in real time (55+ FPS), computing stereoscopic 3D depth, and broadcasting proactive alerts across vehicle CAN bus and GPS networks. Published research paper in IEEE and awarded **5th Place Globally** at **ICOSEC 2024**.
+
+<br/>
+
+### 🛠️ Technology Stack
+
+`Python` `YOLOv8` `OpenCV` `TensorRT` `FastAPI` `CAN Bus` `GPS` `IEEE Research`
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🤖 [Enterprise AI Operations Agent](https://github.com/srikhyathi/Enterprise-AI-Operations-Agent)
+
+### `GenAI × RAG × AI Agents × CyberForge Hackathon`
+
+Autonomous enterprise governance and AIOps engine developed during **Mitigata's CyberForge Hackathon** featuring role-based access control, real-time anomaly detection, automated root-cause correlation, and safe policy-guided remediation.
+
+<br/>
+
+### 🛠️ Technology Stack
+
+`Python` `FastAPI` `React` `TypeScript` `LLM` `RAG` `pgvector` `Docker` `AWS`
 
 </td>
 
 </tr>
 </table>
-
----
-
-# 🏆 Research & Publication
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/IEEE-PUBLISHED-00629B?style=for-the-badge&logo=ieee&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/ICOSEC-2024-6C63FF?style=for-the-badge"/>
-
-<br/><br/>
-
-## 🤖 AI-Driven Pothole Recognition and Autonomous Vehicle Alert System
-
-**5th International Conference on Smart Electronics and Communication (ICOSEC 2024)**
-
-📍 Trichy, India
-
-📚 IEEE Conference Publication
-
-</div>
-
----
-
-# 💼 Experience
-
-### ☕ Java Full Stack Developer Intern
-**Brain Ovation · 3 Months**
-
-`Java` · `Spring Boot` · `React` · `REST APIs`
-
-Worked with backend development, frontend integration and full-stack application development.
-
----
-
-### 🐍 Python Full Stack Developer Intern
-**Brain Ovation · 3 Months**
-
-`Python` · `Django` · `Flask` · `HTML` · `CSS` · `JavaScript`
-
-Worked with Python-based backend development, web applications and frontend integration.
-
----
-
-### 🚆 Embedded Systems Internship
-**South Central Railway**
-
-Hands-on exposure to embedded systems and related technologies.
 
 ---
 
@@ -206,7 +166,7 @@ Hands-on exposure to embedded systems and related technologies.
 | 🎨 Frontend | HTML · CSS · JavaScript |
 | 🗄️ Database | SQL · PL/SQL · Oracle · MySQL · DBMS |
 | 🤖 AI / ML | YOLO · TensorFlow · OpenCV |
-| 🔌 IoT / Embedded | ESP32 · GPS · IoT |
+| 🔌 IoT / Embedded | ESP32 · GPS · Arduino UNO · Raspberry Pi · Radar Sensors · IoT |
 | ☁️ Cloud | AWS · Azure · GCP |
 | ⚙️ DevOps / IaC | Terraform |
 | 🔗 Backend | REST APIs |
@@ -215,33 +175,11 @@ Hands-on exposure to embedded systems and related technologies.
 
 </div>
 
----
-
-# 🎓 Education
-
-### 🎓 B.Tech — Electronics & Communication Engineering
-
-**Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT)**
-
----
-
-### 🎓 Diploma — Electronics & Communication Engineering
-
-**Krishnaveni Polytechnic College**
-
----
-
-### 🏫 SSC
-
-**Narayana E-Techno School**
-
----
-
 <div align="center">
 
-# 🌱 Currently Learning
+# ⚡ Technology Focus
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2300&pause=650&center=true&vCenter=true&width=750&lines=Cloud+Computing+%E2%98%81%EF%B8%8F;DevOps+%26+Automation+%E2%9A%99%EF%B8%8F;AI+%26+Machine+Learning+%F0%9F%A4%96;Data+%26+Database+Technologies+%F0%9F%97%84%EF%B8%8F;Building+Industry-Ready+Projects+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&duration=2300&pause=800&color=00D9FF&center=true&vCenter=true&width=850&height=55&lines=Cloud%20Computing%20%E2%98%81%EF%B8%8F%3BDevOps%20%26%20Automation%20%E2%9A%99%EF%B8%8F%3BAI%20%26%20Machine%20Learning%20%F0%9F%A4%96%3BData%20%26%20Database%20Technologies%3BEngineering%20Real-World%20Technology%20Solutions%20%F0%9F%9A%80" alt="Technology Focus Animation" />
 
 </div>
 
@@ -271,43 +209,21 @@ Hands-on exposure to embedded systems and related technologies.
 
 ---
 
-# 📈 My Development Journey
-
-<div align="center">
-
-### **Learn → Build → Test → Deploy → Improve**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=700&center=true&vCenter=true&width=750&lines=Every+project+is+a+learning+experience.;Every+problem+is+an+opportunity+to+build.;Every+failure+is+a+step+towards+improvement.;Keep+learning.+Keep+building.+Keep+growing.+%F0%9F%9A%80" />
-
-</div>
-
----
-
 # 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/srikhyathi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sri-khyathi/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://discord.com">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=700&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub+profile!+%F0%9F%92%99;Let's+build+something+meaningful+together!+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=45&lines=Thanks%20for%20visiting%20my%20GitHub%20profile!%20%F0%9F%92%99" alt="Thank You Animation" />
 
 </div>
 
@@ -315,6 +231,22 @@ Hands-on exposure to embedded systems and related technologies.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,45:00B4D8,100:00E5FF&height=140&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,45:00B4D8,100:00E5FF&height=140&section=footer" alt="Footer Banner" />
 
 </div>
+
+
+---
+
+<div align="center">
+
+# 📊 GitHub Activity Studio
+
+<img src="./github_radar_chart.svg" alt="GitHub activity radar chart" width="500" />
+
+<sub>🌿 Code smarter. Build consistently. Keep growing.</sub>
+
+</div>
+
+---
+
