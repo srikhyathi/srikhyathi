@@ -27,7 +27,7 @@
 
 # 👋 About Me
 
-Hi! I'm **Sri Khyathi**, a B.Tech graduate in Electronics and Communication Engineering with hands-on experience in **AWS cloud infrastructure, Docker, Kubernetes, Terraform, and CI/CD workflows**.
+Hi! I'm **Sri Khyathi**, hands-on experience in **AWS cloud infrastructure, Docker, Kubernetes, Terraform, and CI/CD workflows**.
 
 I'm familiar with **Linux, Git, and Python**, with a strong focus on cloud infrastructure provisioning, application deployment, and DevOps engineering.
 
